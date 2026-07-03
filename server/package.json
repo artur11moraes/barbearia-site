@@ -4,9 +4,12 @@
   "private": true,
   "type": "commonjs",
   "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
   "scripts": {
-    "start": "node server.js",
-    "seed": "node seed.js"
+    "start": "node --experimental-sqlite seed.js && node --experimental-sqlite server.js",
+    "seed": "node --experimental-sqlite seed.js"
   },
   "dependencies": {
     "cors": "^2.8.6",
