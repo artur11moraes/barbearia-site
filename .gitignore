@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+
+# Banco de dados local — nunca deve ir para o repositório (tem senha do dono
+# e PINs dos barbeiros com hash, e dados reais de clientes em produção).
+server/barbershop.db
+
+.env
+.env.local
